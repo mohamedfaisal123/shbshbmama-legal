@@ -74,8 +74,8 @@ h1{font-size:clamp(1.9rem,4.6vw,2.9rem);line-height:1.14;margin:0;font-weight:40
 .doc li{margin:0 0 .45rem}
 .doc strong{font-weight:600}
 
-.doc[lang="en"] .lead::first-letter{float:left;font-size:3.4em;line-height:.82;padding-inline-end:.06em;padding-block-start:.06em;font-weight:400}
-.doc[lang="ar"] .op{font-size:1.7em;line-height:1;margin-inline-end:.05em}
+.doc[lang="en"] .lead::first-letter{float:left;font-size:3.4em;line-height:.82;padding-inline-end:.02em;padding-block-start:.04em;font-weight:400}
+.doc[lang="ar"] .op{font-size:1.85em;line-height:1;margin-inline-end:.05em}
 .lh-meta span,.docfooter span{unicode-bidi:isolate}
 
 .note{background:#f6f6f6;border-inline-start:3px solid var(--ink);padding:16px 20px;margin:0 0 1.1rem;max-width:62ch;font-size:.95rem}
@@ -87,7 +87,7 @@ h1{font-size:clamp(1.9rem,4.6vw,2.9rem);line-height:1.14;margin:0;font-weight:40
 
 /* ---------- seal ---------- */
 .seal{display:flex;justify-content:center;margin:3.6rem 0 0}
-.seal svg{width:132px;height:132px;opacity:.9;transform:rotate(-6deg)}
+.seal svg{width:142px;height:142px;opacity:.9;transform:rotate(-6deg)}
 
 /* ---------- document index (cover page) ---------- */
 .doclist{list-style:none;margin:2.2rem 0 0;padding:0;border-top:1px solid var(--ink)}
