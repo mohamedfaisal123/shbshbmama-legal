@@ -115,3 +115,14 @@ h1{font-size:clamp(1.9rem,4.6vw,2.9rem);line-height:1.14;margin:0;font-weight:40
   .sheet{border:0;box-shadow:none;margin:0;max-width:none}
   .pad{padding:0}
 }
+
+@media (max-width:560px){
+  .topbar .in{flex-wrap:nowrap;gap:0 14px;padding:11px 10px;font-size:10.5px;letter-spacing:.02em}
+  .topbar .lat{display:none}
+  .topbar a{padding:2px 0}
+  .topbar a[aria-current="page"]{padding-bottom:2px}
+  .lh-mark{width:84px;height:84px}
+  .lh-mark .est{display:none}
+  .lh-meta{gap:4px 14px;font-size:9.5px;letter-spacing:.1em}
+  .docfooter{gap:4px 14px;font-size:9.5px;letter-spacing:.1em}
+}
