@@ -9,7 +9,7 @@
      title   32px / 1.25   page title (h1)
      h2      22px / 1.30   section heading
      h3      17px / 1.45   subheading
-     body    16px / 1.70   paragraphs, lists, tables
+     body    16px / 1.75   paragraphs, lists, tables
      small   13px / 1.50   nav, meta line, footer, table captions
 
    RULES
@@ -53,9 +53,9 @@ body{
   margin:0;
   background:#fff;
   color:var(--ink);
-  font-family:"Noto Naskh Arabic","Amiri",Georgia,"Times New Roman",serif;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic","Helvetica Neue",Arial,sans-serif;
   font-size:var(--t-body);
-  line-height:1.7;
+  line-height:1.75;
 }
 
 .wrap{max-width:var(--col);margin:0 auto;padding:0 var(--s4)}
