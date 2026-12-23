@@ -1,123 +1,119 @@
 /* Shbshb Mama — official documents · monochrome document style */
 :root{
   --ink:#0d0d0d;
-  --gray:#6e6e6e;
-  --hair:#dcdcdc;
+  --gray:#5f5f5f;
+  --hair:#cfcfcf;
   --paper:#fff;
-  --page:#eeeeee;
+  --gut:64px;
+  --col:1040px;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;overflow-x:hidden}
 body{
-  margin:0;background:var(--page);color:var(--ink);
+  margin:0;background:var(--paper);color:var(--ink);overflow-x:hidden;
   font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Amiri","Noto Naskh Arabic","Traditional Arabic","Times New Roman",serif;
-  font-size:18px;line-height:1.72;
+  font-size:17.5px;line-height:1.7;
   -webkit-font-smoothing:antialiased;
 }
 a{color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(13,13,13,.45)}
 a:hover{border-bottom-color:var(--ink)}
 [lang="ar"]{line-height:1.95}
 
-/* ---------- site bar ---------- */
-.topbar{background:#fff;border-bottom:1px solid var(--hair)}
-.topbar .in{max-width:960px;margin:0 auto;padding:14px 18px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+/* ---------- site bar: full-width band, part of the document ---------- */
+.topbar{background:var(--paper);border-bottom:1px solid var(--ink)}
+.topbar .in{max-width:var(--col);margin:0 auto;padding:14px var(--gut);display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
 .topbar .lat{white-space:nowrap}
 .topbar a{color:var(--gray);border:0}
 .topbar a[aria-current="page"]{color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:3px}
 
-/* ---------- sheet ---------- */
-.sheet{max-width:960px;margin:26px auto 60px;background:var(--paper);border:1px solid var(--hair);box-shadow:0 24px 60px rgba(0,0,0,.06)}
-.pad{padding:70px 84px 58px}
-@media (max-width:820px){.sheet{margin:14px 10px 34px}.pad{padding:34px 22px 30px}}
+/* ---------- sheet: the page fills the screen ---------- */
+.sheet{background:var(--paper);margin:0;max-width:none;border:0;box-shadow:none}
+.pad{max-width:var(--col);margin:0 auto;padding:48px var(--gut) 44px}
 
 /* ---------- letterhead ---------- */
 .lh{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}
-.lh-ar{font-size:1.55rem;margin:0;letter-spacing:.02em;line-height:1.2}
-.lh-en{margin:4px 0 0;font-size:.62rem;letter-spacing:.4em;text-transform:uppercase;color:var(--gray)}
-.lh-sub{margin:10px 0 0;font-size:.72rem;letter-spacing:.06em;color:var(--gray)}
-.lh-mark{width:112px;height:112px;flex:none;opacity:.9}
-.rule-double{border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);height:3px;margin:18px 0 0}
-.lh-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 30px;font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--gray);margin:12px 0 0;direction:ltr}
+.lh-ar{font-size:1.62rem;font-weight:700;margin:0;letter-spacing:.01em;line-height:1.2}
+.lh-en{margin:5px 0 0;font-size:.62rem;letter-spacing:.4em;text-transform:uppercase;color:var(--gray)}
+.lh-sub{margin:10px 0 0;font-size:.74rem;letter-spacing:.05em;color:var(--gray)}
+.lh-mark{width:112px;height:112px;flex:none}
+.rule-double{width:100vw;margin-inline:calc(50% - 50vw);border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);height:4px;margin-top:20px;margin-bottom:0}
+.lh-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 34px;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gray);margin:14px 0 0;direction:ltr}
+.lh-meta span,.docfooter span{unicode-bidi:isolate}
 
 /* ---------- title ---------- */
-.titleblock{margin:52px 0 0}
-h1{font-size:clamp(1.9rem,4.6vw,2.9rem);line-height:1.14;margin:0;font-weight:400;letter-spacing:-.01em}
-.subtitle{font-size:.92rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gray);margin:12px 0 0}
-.docmeta{font-size:.86rem;color:var(--gray);margin:16px 0 0;max-width:60ch}
-.langswitch{display:flex;gap:14px;align-items:center;margin:28px 0 0;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase}
+.titleblock{margin:44px 0 0}
+h1{font-size:clamp(1.9rem,4.4vw,2.85rem);line-height:1.12;margin:0;font-weight:700;letter-spacing:-.005em}
+.subtitle{font-size:.9rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gray);margin:12px 0 0}
+.docmeta{font-size:.86rem;color:var(--gray);margin:16px 0 0;max-width:66ch}
+.langswitch{display:flex;gap:14px;align-items:center;margin:26px 0 0;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase}
 .langswitch a{border:0;color:var(--gray)}
 .langswitch a:hover{color:var(--ink)}
 .langswitch span{color:var(--hair)}
 
 /* ---------- contents ---------- */
-.toc{margin:44px 0 0;padding:22px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.toc{margin:40px 0 0;padding:22px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
 .toc-kicker{margin:0 0 14px;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gray)}
 .toc ol{list-style:none;margin:0;padding:0;counter-reset:toc}
-.toc li{counter-increment:toc;display:flex;gap:12px;align-items:baseline;margin:0 0 7px;font-size:.93rem}
+.toc li{counter-increment:toc;display:flex;gap:12px;align-items:baseline;margin:0 0 7px;font-size:.94rem}
 .toc li::before{content:counter(toc,decimal);color:var(--gray);min-width:1.7em;font-size:.85em;font-variant-numeric:tabular-nums}
 .doc[lang="ar"] .toc li::before{content:counter(toc,arabic-indic)}
 .toc a{border:0;color:var(--ink)}
 .toc a:hover{border-bottom:1px solid var(--ink)}
 
 /* ---------- document body ---------- */
-.doc{margin:54px 0 0;counter-reset:sec}
-.doc p,.doc ul,.doc ol{max-width:62ch}
-.doc h2{position:relative;counter-increment:sec;counter-reset:sub;font-size:1.32rem;font-weight:400;margin:2.9rem 0 1rem;padding-inline-start:3.6rem;padding-top:1.5rem;border-top:1px solid var(--hair);line-height:1.3}
+.doc{margin:48px 0 0;counter-reset:sec}
+.doc p,.doc ul,.doc ol{max-width:68ch}
+.doc h2{position:relative;counter-increment:sec;counter-reset:sub;font-size:1.3rem;font-weight:700;margin:3rem 0 1rem;padding-inline-start:3.8rem;padding-top:1.4rem;border-top:1px solid var(--ink);line-height:1.3}
 .doc h2:first-of-type{border-top:0;padding-top:0;margin-top:0}
-.doc h2::before{content:counter(sec,decimal);position:absolute;inset-inline-start:0;top:1.45rem;font-size:2rem;line-height:.9;color:var(--ink);font-variant-numeric:tabular-nums}
-.doc h2:first-of-type::before{top:-.1rem}
+.doc h2::before{content:counter(sec,decimal);position:absolute;inset-inline-start:0;top:1.35rem;font-size:2rem;line-height:.9;color:var(--ink);font-variant-numeric:tabular-nums;font-weight:400}
+.doc h2:first-of-type::before{top:-.12rem}
 .doc[lang="ar"] h2::before{content:counter(sec,arabic-indic)}
-.doc h3{position:relative;counter-increment:sub;font-size:1.04rem;font-weight:600;margin:1.9rem 0 .5rem;padding-inline-start:3.6rem;line-height:1.35}
-.doc h3::before{content:counter(sec,decimal) "." counter(sub,decimal);position:absolute;inset-inline-start:0;top:.12em;font-size:.78rem;letter-spacing:.06em;color:var(--gray);font-variant-numeric:tabular-nums}
+.doc h3{position:relative;counter-increment:sub;font-size:1.05rem;font-weight:700;margin:2rem 0 .55rem;padding-inline-start:3.8rem;line-height:1.35}
+.doc h3::before{content:counter(sec,decimal) "." counter(sub,decimal);position:absolute;inset-inline-start:0;top:.16em;font-size:.78rem;letter-spacing:.06em;color:var(--gray);font-variant-numeric:tabular-nums;font-weight:400}
 .doc[lang="ar"] h3::before{content:counter(sec,arabic-indic) "٫" counter(sub,arabic-indic)}
 .doc p{margin:0 0 1.05rem}
-.doc ul,.doc ol{padding-inline-start:1.25rem;margin:0 0 1.1rem}
-.doc li{margin:0 0 .45rem}
-.doc strong{font-weight:600}
+.doc ul,.doc ol{padding-inline-start:1.3rem;margin:0 0 1.1rem}
+.doc li{margin:0 0 .5rem}
+.doc strong{font-weight:700}
 
-.doc[lang="en"] .lead::first-letter{float:left;font-size:3.4em;line-height:.82;padding-inline-end:.02em;padding-block-start:.04em;font-weight:400}
-.doc[lang="ar"] .op{font-size:1.85em;line-height:1;margin-inline-end:.05em}
-.lh-meta span,.docfooter span{unicode-bidi:isolate}
+.doc[lang="en"] .lead::first-letter{float:left;font-size:3.3em;line-height:.82;padding-inline-end:.04em;padding-block-start:.04em;font-weight:700}
+.doc[lang="ar"] .op{font-size:1.7em;line-height:1;margin-inline-end:.05em;font-weight:700}
 
-.note{background:#f6f6f6;border-inline-start:3px solid var(--ink);padding:16px 20px;margin:0 0 1.1rem;max-width:62ch;font-size:.95rem}
+.note{background:#f4f4f4;border-inline-start:3px solid var(--ink);padding:16px 20px;margin:0 0 1.1rem;max-width:68ch;font-size:.96rem}
 
 /* ---------- ornament / divider ---------- */
-.orn{display:flex;align-items:center;gap:16px;margin:3.4rem 0 0;color:var(--gray)}
-.orn::before,.orn::after{content:"";flex:1;height:1px;background:var(--ink);opacity:.25}
+.orn{display:flex;align-items:center;gap:18px;margin:3.6rem 0 0;color:var(--gray)}
+.orn::before,.orn::after{content:"";flex:1;height:1px;background:var(--ink);opacity:.4}
 .orn span{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;white-space:nowrap}
 
 /* ---------- seal ---------- */
-.seal{display:flex;justify-content:center;margin:3.6rem 0 0}
-.seal svg{width:142px;height:142px;opacity:.9;transform:rotate(-6deg)}
+.seal{display:flex;justify-content:center;margin:3.8rem 0 0}
+.seal svg{width:140px;height:140px}
 
 /* ---------- document index (cover page) ---------- */
 .doclist{list-style:none;margin:2.2rem 0 0;padding:0;border-top:1px solid var(--ink)}
-.doclist li{display:grid;grid-template-columns:4.6rem 1fr;gap:0 20px;padding:26px 0;border-bottom:1px solid var(--hair);align-items:start}
+.doclist li{display:grid;grid-template-columns:4.8rem 1fr;gap:0 22px;padding:26px 0;border-bottom:1px solid var(--hair);align-items:start}
 .doclist .num{font-size:2.1rem;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
-.doclist .t{font-size:1.18rem;display:inline-block;margin:0 0 6px}
-.doclist .d{margin:0;color:var(--gray);font-size:.94rem;max-width:52ch}
+.doclist .t{font-size:1.18rem;font-weight:700;display:inline-block;margin:0 0 6px}
+.doclist .d{margin:0;color:var(--gray);font-size:.94rem;max-width:56ch}
 .doclist .go{display:block;margin:10px 0 0;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gray)}
 
-/* ---------- footer ---------- */
-.docfooter{border-top:1px solid var(--ink);padding:18px 84px;display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:space-between;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gray);direction:ltr}
-@media (max-width:820px){
-  .docfooter{padding:16px 22px}
-  .doc h2{padding-inline-start:2.6rem}
-  .doc h3{padding-inline-start:2.6rem}
-  .doc h2::before{font-size:1.5rem}
-  .lh-mark{width:72px;height:72px}
-  .seal svg{width:104px;height:104px}
-}
+/* ---------- footer: full-width band ---------- */
+.docfooter{width:100vw;margin-inline:calc(50% - 50vw);border-top:2px solid var(--ink);padding:18px var(--gut);display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:space-between;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gray);direction:ltr}
 
-@media print{
-  body{background:#fff}
-  .topbar{display:none}
-  .sheet{border:0;box-shadow:none;margin:0;max-width:none}
-  .pad{padding:0}
+@media (max-width:820px){
+  :root{--gut:24px}
+  .pad{padding:30px var(--gut) 30px}
+  .doc h2{padding-inline-start:2.7rem}
+  .doc h3{padding-inline-start:2.7rem}
+  .doc h2::before{font-size:1.5rem}
+  .lh-mark{width:76px;height:76px}
+  .seal svg{width:104px;height:104px}
+  .doclist li{grid-template-columns:3.2rem 1fr;gap:0 14px}
 }
 
 @media (max-width:560px){
-  .topbar .in{flex-wrap:nowrap;gap:0 14px;padding:11px 10px;font-size:10.5px;letter-spacing:.02em}
+  .topbar .in{flex-wrap:nowrap;gap:0 14px;padding:11px 12px;font-size:10.5px;letter-spacing:.02em}
   .topbar .lat{display:none}
   .topbar a{padding:2px 0}
   .topbar a[aria-current="page"]{padding-bottom:2px}
@@ -125,4 +121,11 @@ h1{font-size:clamp(1.9rem,4.6vw,2.9rem);line-height:1.14;margin:0;font-weight:40
   .lh-mark .est{display:none}
   .lh-meta{gap:4px 14px;font-size:9.5px;letter-spacing:.1em}
   .docfooter{gap:4px 14px;font-size:9.5px;letter-spacing:.1em}
+}
+
+@media print{
+  body{background:#fff}
+  .topbar{display:none}
+  .sheet{border:0;box-shadow:none;margin:0;max-width:none}
+  .pad{max-width:none;padding:0}
 }
